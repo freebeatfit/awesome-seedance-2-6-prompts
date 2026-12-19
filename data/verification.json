@@ -1,0 +1,531 @@
+{
+  "fal-ridge-mountain-bike": {
+    "status": "found",
+    "model": "Seedance 2.6",
+    "source": "https://fal.ai/models/bytedance/seedance-2.6/text-to-video",
+    "source_date": "2026-12-18",
+    "evidence": "Public model playground initialInput paired with requestData.json_output.video.",
+    "prompt_hash": "sha256:65005726074b757d789669c3985ec882d1dc05f8ed2328c0c4c1dd1ca24f06ad",
+    "video_url": "https://v3b.fal.media/files/b/0ab6eb84/egLcuHxRuepJRVpJkY6-6_video.mp4",
+    "preview": {
+      "kind": "output video frame",
+      "frame_seconds": 0,
+      "source": "https://v3b.fal.media/files/b/0ab6eb84/egLcuHxRuepJRVpJkY6-6_video.mp4",
+      "bytes": 11063
+    },
+    "duration": 10.08,
+    "aspect_ratio": "16:9"
+  },
+  "fal-sunbeam-ballet": {
+    "status": "found",
+    "model": "Seedance 2.6",
+    "source": "https://fal.ai/models/bytedance/seedance-2.6/image-to-video",
+    "source_date": "2026-12-18",
+    "evidence": "Public model playground initialInput paired with requestData.json_output.video.",
+    "prompt_hash": "sha256:f586f33f7110cdf27d4b0bfa5e2cb9202e86fd16397d50da05d0855c302c920f",
+    "video_url": "https://v3b.fal.media/files/b/0ab6eb89/0keMfKda0bi7kw6Ekx3UF_video.mp4",
+    "preview": {
+      "kind": "output video frame",
+      "frame_seconds": 0,
+      "source": "https://v3b.fal.media/files/b/0ab6eb89/0keMfKda0bi7kw6Ekx3UF_video.mp4",
+      "bytes": 27022
+    },
+    "duration": 8.064,
+    "aspect_ratio": "16:9"
+  },
+  "fal-black-sand-beach": {
+    "status": "found",
+    "model": "Seedance 2.6",
+    "source": "https://fal.ai/models/bytedance/seedance-2.6/reference-to-video",
+    "source_date": "2026-12-18",
+    "evidence": "Public model playground initialInput paired with requestData.json_output.video.",
+    "prompt_hash": "sha256:bd8990ca029b262286a19bbf7f265b33aacf0869fa0db9e0ad6c717b1c40d8fa",
+    "video_url": "https://v3b.fal.media/files/b/0ab6eb89/ulNcS_RLRPkjhbcRDAwmi_video.mp4",
+    "preview": {
+      "kind": "output video frame",
+      "frame_seconds": 0,
+      "source": "https://v3b.fal.media/files/b/0ab6eb89/ulNcS_RLRPkjhbcRDAwmi_video.mp4",
+      "bytes": 16014
+    },
+    "duration": 10.08,
+    "aspect_ratio": "16:9"
+  },
+  "openrouter-winter-storefront": {
+    "status": "found",
+    "model": "Seedance 2.6",
+    "source": "https://openrouter.ai/bytedance/seedance-2.6",
+    "source_date": "2026-12-18",
+    "evidence": "Text to Video output card. The second 4K card uses the identical prompt.",
+    "prompt_hash": "sha256:a7ecdcf016b20ab8fbee3fa72e0b6c2014c1268748ec3cd41a1a66b82bc78d62",
+    "video_url": "https://model-assets.openrouter.ai/model-examples/bytedance/seedance-2.6-20261218/7e21b1e7-61b5-4bec-b636-e5010309e1f6/original-0.mp4",
+    "preview": {
+      "kind": "provider output poster",
+      "frame_seconds": null,
+      "source": "https://model-assets.openrouter.ai/model-examples/bytedance/seedance-2.6-20261218/7e21b1e7-61b5-4bec-b636-e5010309e1f6/thumb-0.webp",
+      "bytes": 22651
+    },
+    "duration": 5,
+    "aspect_ratio": "16:9"
+  },
+  "openart-armored-robot-battle": {
+    "status": "found",
+    "model": "Seedance 2.6",
+    "source": "https://openart.ai/blog/seedance-2-6-prompt-guide/",
+    "source_date": "2026-12-18",
+    "evidence": "Exact prompt value from the source’s example button paired with its adjacent Seedance 2.6 video.",
+    "prompt_hash": "sha256:070670b2b2874c96e4d17fba84d5a4ea9b839cae23e8bfae3f60cbf1328e9af5",
+    "video_url": "https://cdn.openart.ai/openart-strapi-assets/openart_cgt_20261218160354_qjw4y_1797581137563_781bcbc2_5703f557fb/openart_cgt_20261218160354_qjw4y_1797581137563_781bcbc2_5703f557fb.mp4",
+    "preview": {
+      "kind": "output video frame",
+      "frame_seconds": 0,
+      "source": "https://cdn.openart.ai/openart-strapi-assets/openart_cgt_20261218160354_qjw4y_1797581137563_781bcbc2_5703f557fb/openart_cgt_20261218160354_qjw4y_1797581137563_781bcbc2_5703f557fb.mp4",
+      "bytes": 17524
+    },
+    "duration": 10.042,
+    "aspect_ratio": "16:9"
+  },
+  "openart-figure-skating": {
+    "status": "found",
+    "model": "Seedance 2.6",
+    "source": "https://openart.ai/blog/seedance-2-6-prompt-guide/",
+    "source_date": "2026-12-18",
+    "evidence": "Exact prompt value from the source’s example button paired with its adjacent Seedance 2.6 video.",
+    "prompt_hash": "sha256:0d45c48caa06d25b3117d6299ce4be28c042a2bd99bb300f7dd7762d7b2616c8",
+    "video_url": "https://cdn.openart.ai/openart-strapi-assets/openart_cgt_20261218160409_4hw40_1797581197667_adf33996_aa9cf58666/openart_cgt_20261218160409_4hw40_1797581197667_adf33996_aa9cf58666.mp4",
+    "preview": {
+      "kind": "output video frame",
+      "frame_seconds": 0,
+      "source": "https://cdn.openart.ai/openart-strapi-assets/openart_cgt_20261218160409_4hw40_1797581197667_adf33996_aa9cf58666/openart_cgt_20261218160409_4hw40_1797581197667_adf33996_aa9cf58666.mp4",
+      "bytes": 26998
+    },
+    "duration": 10.042,
+    "aspect_ratio": "16:9"
+  },
+  "openart-rainy-car-chase": {
+    "status": "found",
+    "model": "Seedance 2.6",
+    "source": "https://openart.ai/blog/seedance-2-6-prompt-guide/",
+    "source_date": "2026-12-18",
+    "evidence": "Exact prompt value from the source’s example button paired with its adjacent Seedance 2.6 video.",
+    "prompt_hash": "sha256:89608919ea21d158d0b43a39f20e5682988b6c74c27f341507a92b12e6b91020",
+    "video_url": "https://cdn.openart.ai/openart-strapi-assets/openart_cgt_20261218161655_6t7un_1797581922902_711d0dbb_16313ae5ad/openart_cgt_20261218161655_6t7un_1797581922902_711d0dbb_16313ae5ad.mp4",
+    "preview": {
+      "kind": "output video frame",
+      "frame_seconds": 0,
+      "source": "https://cdn.openart.ai/openart-strapi-assets/openart_cgt_20261218161655_6t7un_1797581922902_711d0dbb_16313ae5ad/openart_cgt_20261218161655_6t7un_1797581922902_711d0dbb_16313ae5ad.mp4",
+      "bytes": 21042
+    },
+    "duration": 12.042,
+    "aspect_ratio": "16:9"
+  },
+  "openart-tennis-forehand": {
+    "status": "found",
+    "model": "Seedance 2.6",
+    "source": "https://openart.ai/blog/seedance-2-6-overview/",
+    "source_date": "2026-12-18",
+    "evidence": "Exact prompt value from the source’s example button paired with its adjacent Seedance 2.6 video.",
+    "prompt_hash": "sha256:8e74e2c7202b979a4c7a1a709ce9560c731aca0c085b363a448bad32b1ba5e2a",
+    "video_url": "https://cdn.openart.ai/openart-strapi-assets/sd_2_6_tennis_shot_sample_c300859f75/sd_2_6_tennis_shot_sample_c300859f75.mp4",
+    "preview": {
+      "kind": "output video frame",
+      "frame_seconds": 0,
+      "source": "https://cdn.openart.ai/openart-strapi-assets/sd_2_6_tennis_shot_sample_c300859f75/sd_2_6_tennis_shot_sample_c300859f75.mp4",
+      "bytes": 34090
+    },
+    "duration": 7.042,
+    "aspect_ratio": "16:9"
+  },
+  "openart-chef-salad": {
+    "status": "found",
+    "model": "Seedance 2.6",
+    "source": "https://openart.ai/blog/seedance-2-6-overview/",
+    "source_date": "2026-12-18",
+    "evidence": "Exact prompt value from the source’s example button paired with its adjacent Seedance 2.6 video.",
+    "prompt_hash": "sha256:1365a91a97f9c7189d8659d829da7b9ceda2af7dcc924b9e05f97ed2dea3f131",
+    "video_url": "https://cdn.openart.ai/openart-strapi-assets/openart_cgt_20261218151044_0u5ek_1797577974685_7df3ae6e_28394cc080/openart_cgt_20261218151044_0u5ek_1797577974685_7df3ae6e_28394cc080.mp4",
+    "preview": {
+      "kind": "output video frame",
+      "frame_seconds": 0,
+      "source": "https://cdn.openart.ai/openart-strapi-assets/openart_cgt_20261218151044_0u5ek_1797577974685_7df3ae6e_28394cc080/openart_cgt_20261218151044_0u5ek_1797577974685_7df3ae6e_28394cc080.mp4",
+      "bytes": 22681
+    },
+    "duration": 11.042,
+    "aspect_ratio": "16:9"
+  },
+  "oakgen-rooftop-parkour": {
+    "status": "found",
+    "model": "Seedance 2.6",
+    "source": "https://oakgen.ai/blog/seedance-2-6-prompt-guide",
+    "source_date": "2026-12-18",
+    "evidence": "Prompt block and first-take Seedance 2.6 result dated December 18.",
+    "prompt_hash": "sha256:afe5d64aec9e93efe06165d6a9f8712576e3ec7e929c0a193daeb57ca4f60e56",
+    "video_url": "https://cdn.oakgen.ai/model-pages/seedance-2-6/blog/action-seedance-2-6.mp4",
+    "preview": {
+      "kind": "output video frame",
+      "frame_seconds": 0,
+      "source": "https://cdn.oakgen.ai/model-pages/seedance-2-6/blog/action-seedance-2-6.mp4",
+      "bytes": 16989
+    },
+    "duration": 6.08,
+    "aspect_ratio": "16:9"
+  },
+  "oakgen-bakery-dialogue": {
+    "status": "found",
+    "model": "Seedance 2.6",
+    "source": "https://oakgen.ai/blog/seedance-2-6-prompt-guide",
+    "source_date": "2026-12-18",
+    "evidence": "Prompt block and first-take Seedance 2.6 result dated December 18.",
+    "prompt_hash": "sha256:2f0c6b0a9dc437f2987b5ae925178deb34114c2f0ffdc0b599543793a06d90e2",
+    "video_url": "https://cdn.oakgen.ai/model-pages/seedance-2-6/blog/dialogue-seedance-2-6.mp4",
+    "preview": {
+      "kind": "output video frame",
+      "frame_seconds": 0,
+      "source": "https://cdn.oakgen.ai/model-pages/seedance-2-6/blog/dialogue-seedance-2-6.mp4",
+      "bytes": 20316
+    },
+    "duration": 5.056,
+    "aspect_ratio": "16:9"
+  },
+  "segmind-drum-line": {
+    "status": "found",
+    "model": "Seedance 2.6",
+    "source": "https://www.segmind.com/@abhilashmirji/seedance-2-6",
+    "source_date": "2026-12-18",
+    "evidence": "Seedance 2.6 example card with copyable prompt and rendered output.",
+    "prompt_hash": "sha256:85d6a89ac07b5666f7dcee58acb74f0e11352c3d762b72d793c1a59fc4cb408b",
+    "video_url": "https://segmind-resources.s3.amazonaws.com/output/seedance-2.6-example-multi-shot-performance-bdbe138f.mp4",
+    "preview": {
+      "kind": "output video frame",
+      "frame_seconds": 0,
+      "source": "https://segmind-resources.s3.amazonaws.com/output/seedance-2.6-example-multi-shot-performance-bdbe138f.mp4",
+      "bytes": 23475
+    },
+    "duration": 5.056,
+    "aspect_ratio": "9:16"
+  },
+  "segmind-chili-crisp": {
+    "status": "found",
+    "model": "Seedance 2.6",
+    "source": "https://www.segmind.com/@abhilashmirji/seedance-2-6",
+    "source_date": "2026-12-18",
+    "evidence": "Seedance 2.6 example card with copyable prompt and rendered output.",
+    "prompt_hash": "sha256:fd458d9c9a8cd27b714df620fc348ccc8ad741db41841376a10f1c9017837cf0",
+    "video_url": "https://segmind-resources.s3.amazonaws.com/output/seedance-2.6-example-multi-reference-product-2e68eafe.mp4",
+    "preview": {
+      "kind": "output video frame",
+      "frame_seconds": 0,
+      "source": "https://segmind-resources.s3.amazonaws.com/output/seedance-2.6-example-multi-reference-product-2e68eafe.mp4",
+      "bytes": 23091
+    },
+    "duration": 5.056,
+    "aspect_ratio": "16:9"
+  },
+  "argil-golden-hour-kickflip": {
+    "status": "found",
+    "model": "Seedance 2.6",
+    "source": "https://www.argil.ai/blog/seedance-2-6",
+    "source_date": "2026-12-18",
+    "evidence": "Seedance 2.6 in four clips section, each a single render paired with its prompt.",
+    "prompt_hash": "sha256:e1ffcc6cddb0d1752b0b761ac7c86ca978edc8f1e0fad7e3b21568608fafec2e",
+    "video_url": "https://storage.googleapis.com/argil-web-static/assets/blog/seedance-2-6/seedance-2-6-skateboard-e7e40478.mp4",
+    "preview": {
+      "kind": "output video frame",
+      "frame_seconds": 0,
+      "source": "https://storage.googleapis.com/argil-web-static/assets/blog/seedance-2-6/seedance-2-6-skateboard-e7e40478.mp4",
+      "bytes": 17947
+    },
+    "duration": 10.042,
+    "aspect_ratio": "16:9"
+  },
+  "argil-chef-two-minutes": {
+    "status": "found",
+    "model": "Seedance 2.6",
+    "source": "https://www.argil.ai/blog/seedance-2-6",
+    "source_date": "2026-12-18",
+    "evidence": "Seedance 2.6 in four clips section, each a single render paired with its prompt.",
+    "prompt_hash": "sha256:a39af4efb64f16f36c9aee266150dea9a9d4bbc84b8156084837837e28ddc442",
+    "video_url": "https://storage.googleapis.com/argil-web-static/assets/blog/seedance-2-6/seedance-2-6-chef-dialogue-c3241a97.mp4",
+    "preview": {
+      "kind": "output video frame",
+      "frame_seconds": 0,
+      "source": "https://storage.googleapis.com/argil-web-static/assets/blog/seedance-2-6/seedance-2-6-chef-dialogue-c3241a97.mp4",
+      "bytes": 24378
+    },
+    "duration": 10.042,
+    "aspect_ratio": "9:16"
+  },
+  "argil-dewdrop-macro": {
+    "status": "found",
+    "model": "Seedance 2.6",
+    "source": "https://www.argil.ai/blog/seedance-2-6",
+    "source_date": "2026-12-18",
+    "evidence": "Seedance 2.6 in four clips section, each a single render paired with its prompt.",
+    "prompt_hash": "sha256:9a524c7338a42fa2ae25864629af9d8cce49f4b521d883aff0846721545ec14a",
+    "video_url": "https://storage.googleapis.com/argil-web-static/assets/blog/seedance-2-6/seedance-2-6-dewdrop-4k-be27bb52.mp4",
+    "preview": {
+      "kind": "output video frame",
+      "frame_seconds": 0,
+      "source": "https://storage.googleapis.com/argil-web-static/assets/blog/seedance-2-6/seedance-2-6-dewdrop-4k-be27bb52.mp4",
+      "bytes": 10246
+    },
+    "duration": 10.042,
+    "aspect_ratio": "16:9"
+  },
+  "argil-cliff-village-drone": {
+    "status": "found",
+    "model": "Seedance 2.6",
+    "source": "https://www.argil.ai/blog/seedance-2-6",
+    "source_date": "2026-12-18",
+    "evidence": "Seedance 2.6 in four clips section, each a single render paired with its prompt.",
+    "prompt_hash": "sha256:03924791d14d4dff6755b43298ff0faca92e3cba86cf4bae6691d038936cda85",
+    "video_url": "https://storage.googleapis.com/argil-web-static/assets/blog/seedance-2-6/seedance-2-6-drone-one-take-7601f7d1.mp4",
+    "preview": {
+      "kind": "output video frame",
+      "frame_seconds": 0,
+      "source": "https://storage.googleapis.com/argil-web-static/assets/blog/seedance-2-6/seedance-2-6-drone-one-take-7601f7d1.mp4",
+      "bytes": 32025
+    },
+    "duration": 12.042,
+    "aspect_ratio": "16:9"
+  },
+  "flixly-fisherman-pier": {
+    "status": "found",
+    "model": "Seedance 2.6",
+    "source": "https://www.flixly.ai/blog/seedance-2-6-4k-ai-video",
+    "source_date": "2026-12-18",
+    "evidence": "Prompt block immediately followed by a Seedance 2.6 test clip and render notes.",
+    "prompt_hash": "sha256:d8b01a7a12a9c36ed2211ede0b2fddb86ac9c8fdc76fd7a8b4a539e4b95cc4c2",
+    "video_url": "https://www.flixly.ai/blog-media/seedance-2-6/fisherman-pier.mp4",
+    "preview": {
+      "kind": "output video frame",
+      "frame_seconds": 0,
+      "source": "https://www.flixly.ai/blog-media/seedance-2-6/fisherman-pier.mp4",
+      "bytes": 21234
+    },
+    "duration": 4.064,
+    "aspect_ratio": "16:9"
+  },
+  "flixly-fox-snow": {
+    "status": "found",
+    "model": "Seedance 2.6",
+    "source": "https://www.flixly.ai/blog/seedance-2-6-4k-ai-video",
+    "source_date": "2026-12-18",
+    "evidence": "Prompt block immediately followed by a Seedance 2.6 test clip and render notes.",
+    "prompt_hash": "sha256:ea9203e3bed2dc430426cf9ee5a39573b8335cc9d5cf098639d3111518b34db1",
+    "video_url": "https://www.flixly.ai/blog-media/seedance-2-6/fox-snow-image-to-video.mp4",
+    "preview": {
+      "kind": "output video frame",
+      "frame_seconds": 0,
+      "source": "https://www.flixly.ai/blog-media/seedance-2-6/fox-snow-image-to-video.mp4",
+      "bytes": 78855
+    },
+    "duration": 4.064,
+    "aspect_ratio": "1:1"
+  },
+  "flixly-red-panda-teacups": {
+    "status": "found",
+    "model": "Seedance 2.6",
+    "source": "https://www.flixly.ai/blog/seedance-2-6-4k-ai-video",
+    "source_date": "2026-12-18",
+    "evidence": "Prompt block immediately followed by a Seedance 2.6 test clip and render notes.",
+    "prompt_hash": "sha256:153f56af470f9097e1ae1d1550e3c6e4a5d215310dce29c52eab6dfaff4bf8ee",
+    "video_url": "https://www.flixly.ai/blog-media/seedance-2-6/red-panda-teacups-references.mp4",
+    "preview": {
+      "kind": "output video frame",
+      "frame_seconds": 0,
+      "source": "https://www.flixly.ai/blog-media/seedance-2-6/red-panda-teacups-references.mp4",
+      "bytes": 17930
+    },
+    "duration": 4.064,
+    "aspect_ratio": "16:9"
+  },
+  "flixly-night-market-wok": {
+    "status": "found",
+    "model": "Seedance 2.6",
+    "source": "https://www.flixly.ai/blog/seedance-2-6-4k-ai-video",
+    "source_date": "2026-12-18",
+    "evidence": "Prompt block immediately followed by a Seedance 2.6 test clip and render notes.",
+    "prompt_hash": "sha256:9122bb1377028043e0a8862e6a303505e16c32c142621915a96eb62d9ec55dd6",
+    "video_url": "https://www.flixly.ai/blog-media/seedance-2-6/night-market-cook-1080p.mp4",
+    "preview": {
+      "kind": "output video frame",
+      "frame_seconds": 0,
+      "source": "https://www.flixly.ai/blog-media/seedance-2-6/night-market-cook-1080p.mp4",
+      "bytes": 25682
+    },
+    "duration": 5.042,
+    "aspect_ratio": "16:9"
+  },
+  "flixly-tea-terraces": {
+    "status": "found",
+    "model": "Seedance 2.6",
+    "source": "https://www.flixly.ai/blog/seedance-2-6-4k-ai-video",
+    "source_date": "2026-12-18",
+    "evidence": "Prompt block immediately followed by a Seedance 2.6 test clip and render notes.",
+    "prompt_hash": "sha256:a1685dc64e5b581725e816729121ada8778efa121c7325341289b92e909adf46",
+    "video_url": "https://www.flixly.ai/blog-media/seedance-2-6/tea-terraces-4k.mp4",
+    "preview": {
+      "kind": "output video frame",
+      "frame_seconds": 0,
+      "source": "https://www.flixly.ai/blog-media/seedance-2-6/tea-terraces-4k.mp4",
+      "bytes": 24133
+    },
+    "duration": 5.042,
+    "aspect_ratio": "16:9"
+  },
+  "flixly-coffee-counter": {
+    "status": "found",
+    "model": "Seedance 2.6",
+    "source": "https://www.flixly.ai/blog/seedance-2-6-4k-ai-video",
+    "source_date": "2026-12-18",
+    "evidence": "Prompt block immediately followed by a Seedance 2.6 test clip and render notes.",
+    "prompt_hash": "sha256:0ea993d75a9b24cb7cb80fa519a9702377b0c8986d9e2fb8c7791ab59f5f90b9",
+    "video_url": "https://www.flixly.ai/blog-media/seedance-2-6/barista-auto-length.mp4",
+    "preview": {
+      "kind": "output video frame",
+      "frame_seconds": 0,
+      "source": "https://www.flixly.ai/blog-media/seedance-2-6/barista-auto-length.mp4",
+      "bytes": 26537
+    },
+    "duration": 8.064,
+    "aspect_ratio": "16:9"
+  },
+  "deapi-snowy-forest-drone": {
+    "status": "found",
+    "model": "Seedance 2.6",
+    "source": "https://deapi.ai/blog/seedance-2-6-prompt-guide",
+    "source_date": "2026-12-18",
+    "evidence": "Published prompt from the script’s t2v value and the output the author says it actually rendered.",
+    "prompt_hash": "sha256:962ecf283943bd3e0b28bea7c34f49eb823d2d3abebdd3f970c59e02ea7fa347",
+    "video_url": "https://media.deapi.ai/uploads/2026/12/2026-12-18-fast-action-drone-t2v.mp4",
+    "preview": {
+      "kind": "output video frame",
+      "frame_seconds": 0,
+      "source": "https://media.deapi.ai/uploads/2026/12/2026-12-18-fast-action-drone-t2v.mp4",
+      "bytes": 51905
+    },
+    "duration": 4.064,
+    "aspect_ratio": "16:9"
+  },
+  "byteplus-paper-wardrobe": {
+    "status": "found",
+    "model": "Seedance 2.6",
+    "source": "https://ai.byteplus.com/en/activity/seedance2-6",
+    "source_date": "2026-12-18",
+    "evidence": "Official See Seedance 2.6 in action card (Fashion ad · Narrative prompt) with copy-prompt and video.",
+    "prompt_hash": "sha256:0af4e5bab6e32e7c9180fb72b5acbe61a4b1dd51786350bfbd84d8cabcaacc08",
+    "video_url": "https://sf-bpcms.bytepluscdn.com/obj/byteplus-assets/seedance/01%20sd2.6%20ad.mp4",
+    "preview": {
+      "kind": "provider output poster",
+      "frame_seconds": null,
+      "source": "https://res.gcloudcache.com/eps-vlc/assets/7b7f7aa8775d0e00069d828e64e82e0b",
+      "bytes": 18405
+    },
+    "duration": 27,
+    "aspect_ratio": "16:9"
+  },
+  "byteplus-tilted-space-station": {
+    "status": "found",
+    "model": "Seedance 2.6",
+    "source": "https://ai.byteplus.com/en/activity/seedance2-6",
+    "source_date": "2026-12-18",
+    "evidence": "Official See Seedance 2.6 in action card (Sci-fi short) with copy-prompt and video.",
+    "prompt_hash": "sha256:438af28a633e4f64399c4ae4e98e010b2e77b254daaa03f53ff4a45a13a24aa5",
+    "video_url": "https://sf-bpcms.bytepluscdn.com/obj/byteplus-assets/seedance/02%20sd2.6%20short.mp4",
+    "preview": {
+      "kind": "provider output poster",
+      "frame_seconds": null,
+      "source": "https://res.gcloudcache.com/eps-vlc/assets/c6362a137afe6b72fccc7a1ca41e39aa",
+      "bytes": 20665
+    },
+    "duration": 30,
+    "aspect_ratio": "16:9"
+  },
+  "byteplus-christmas-family": {
+    "status": "found",
+    "model": "Seedance 2.6",
+    "source": "https://ai.byteplus.com/en/activity/seedance2-6",
+    "source_date": "2026-12-18",
+    "evidence": "Official See Seedance 2.6 in action card (Family scene) with copy-prompt and video.",
+    "prompt_hash": "sha256:61cc1f0626980e0cdec0464c78008781f9343c24b5502ee33bc6263041fb34d5",
+    "video_url": "https://sf-bpcms.bytepluscdn.com/obj/byteplus-assets/seedance/03%20sd2.6%20famaily.mp4",
+    "preview": {
+      "kind": "provider output poster",
+      "frame_seconds": null,
+      "source": "https://res.gcloudcache.com/eps-vlc/assets/7bece370d66e6b839a721de807bfe4d1",
+      "bytes": 14385
+    },
+    "duration": 26,
+    "aspect_ratio": "16:9"
+  },
+  "byteplus-blanket-fort": {
+    "status": "found",
+    "model": "Seedance 2.6",
+    "source": "https://ai.byteplus.com/en/activity/seedance2-6",
+    "source_date": "2026-12-18",
+    "evidence": "Official See Seedance 2.6 in action card (Dialogue scene) with copy-prompt and video.",
+    "prompt_hash": "sha256:89b1ff30c8b46711afb3a55f95fcff1cfeae6b4f66f424207a4a533e2102efcd",
+    "video_url": "https://sf-bpcms.bytepluscdn.com/obj/byteplus-assets/seedance/04%20sd2.6%20talk.mp4",
+    "preview": {
+      "kind": "provider output poster",
+      "frame_seconds": null,
+      "source": "https://res.gcloudcache.com/eps-vlc/assets/25871cc65079dc197baf5eb6ec00febd",
+      "bytes": 16086
+    },
+    "duration": 30,
+    "aspect_ratio": "16:9"
+  },
+  "byteplus-crosswind-runway": {
+    "status": "found",
+    "model": "Seedance 2.6",
+    "source": "https://ai.byteplus.com/en/activity/seedance2-6",
+    "source_date": "2026-12-18",
+    "evidence": "Official See Seedance 2.6 in action card (Fashion ad) with copy-prompt and video.",
+    "prompt_hash": "sha256:567397143b9661bb02e18cf8186c5dccb636e9c88f60aba852d98df5bd31da40",
+    "video_url": "https://sf-bpcms.bytepluscdn.com/obj/byteplus-assets/seedance/05%20sd2.6-ad2.mp4",
+    "preview": {
+      "kind": "provider output poster",
+      "frame_seconds": null,
+      "source": "https://res.gcloudcache.com/eps-vlc/assets/dddd7edb02365b0c571f252b17bc530b",
+      "bytes": 27289
+    },
+    "duration": 24,
+    "aspect_ratio": "16:9"
+  },
+  "x-2133728306898116808": {
+    "status": "found",
+    "model": "Seedance 2.6",
+    "source": "https://x.com/GumVue/status/2133728306898116808",
+    "source_date": "2026-12-18",
+    "evidence": "Creator names Seedance 2.6 in the video post and gives the prompt in their direct reply.",
+    "prompt_hash": "sha256:1d162d323b4cafa220cf038895bbe877f522bb345472ad591a7139e9182287b5",
+    "video_url": "https://video.twimg.com/amplify_video/2133728250455113728/vid/avc1/1280x720/xNukRAKJlJXYJbRm.mp4?tag=29",
+    "prompt_source": "https://x.com/GumVue/status/2133728617808953615",
+    "preview": {
+      "kind": "provider output poster",
+      "frame_seconds": null,
+      "source": "https://pbs.twimg.com/amplify_video_thumb/2133728250455113728/img/rMvCHom9H90MSGnl.jpg",
+      "bytes": 24825
+    },
+    "duration": 30.08,
+    "aspect_ratio": "16:9"
+  },
+  "2133776073276191079": {
+    "status": "found",
+    "creator": "akiyoshisan",
+    "published": "2026-12-18",
+    "text": "Seedance 2.6に、細かすぎる指示を10個まとめて投げて検証してみました。\n\n・同じプロンプト・同じ参照（顔・体・声）で、2.5と2.6を1本ずつ。720p・15秒・一発出し\n・中身は「右手でカップ」「左肘でファイル」「右膝で椅子を止める」みたいな、\"左右と順番\"の指示10個\n・私のプランだと、2.5が380cr、2.6が570cr。\n──────────────\n差が出たところ（抜粋）\n④ 右膝で椅子を止める\n　2.5：椅子にそのまま座っちゃう\n　2.6：膝を座面に乗せて、ちゃんと止める\n⑥ 落ちてくるマーカーを、つま先で蹴り上げる\n　2.5：床で止まってから蹴る\n　2.6：床で跳ねたところを蹴り上げる\n⑨ カップは②から⑨まで右手から離さない\n　2.5：6秒で机に置いて、11.5秒で持ち直す\n　2.6：11秒までずっと右手で持ったまま\n──────────────\nプロンプト（短縮版）\n日本の実写の超高速フィジカルコメディ。縦9:16・15秒・7カット。社長は終始真顔。\n画像1＝顔、画像2＝体と服、音声1＝最後の台詞の声。\n①机の上を腹ばいで滑る ②右手で黄色いカップ ③左肘で紫のファイル ④右膝でオレンジの椅子を止める ⑤腕時計の左手でピンクのベル ⑥落ちる緑のマーカーを右つま先で蹴り上げる ⑦左手でつかむ ⑧左胸ポケットに差す ⑨ずっと右手のカップを置く ⑩座って「あ、みんな、すわって。」\nカップは②〜⑨まで右手から離さない。左右反転・背面なし。\n──────────────\n制作フロー\nClaude Codeが司令塔 /  Dreamina CLIで2.5と2.6を同時に生成  → ffmpegで左右比較に組み立て\n──────────────\n2.5も7個は拾っていて、十分強い。\nただ持ったまま別のことをするみたいな、指示が重なるところで2.6の差がはっきり出たかもしれない。\n#Dreamina #DreaminaCPP @dreamina_ai",
+    "videos": [
+      {
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2133775463319580672/img/Sy93gKacJAGiPyvO.jpg",
+        "url": "https://video.twimg.com/amplify_video/2133775463319580672/vid/avc1/1920x1080/iNa6aq5zN2ssOvNu.mp4?tag=29",
+        "duration": 39.991,
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "language": "ja",
+    "prompt": "日本の実写の超高速フィジカルコメディ。縦9:16・15秒・7カット。社長は終始真顔。\n画像1＝顔、画像2＝体と服、音声1＝最後の台詞の声。\n①机の上を腹ばいで滑る ②右手で黄色いカップ ③左肘で紫のファイル ④右膝でオレンジの椅子を止める ⑤腕時計の左手でピンクのベル ⑥落ちる緑のマーカーを右つま先で蹴り上げる ⑦左手でつかむ ⑧左胸ポケットに差す ⑨ずっと右手のカップを置く ⑩座って「あ、みんな、すわって。」\nカップは②〜⑨まで右手から離さない。左右反転・背面なし。\n──────────────\n制作フロー\nClaude Codeが司令塔 /  Dreamina CLIで2.5と2.6を同時に生成  → ffmpegで左右比較に組み立て\n──────────────\n2.5も7個は拾っていて、十分強い。\nただ持ったまま別のことをするみたいな、指示が重なるところで2.6の差がはっきり出たかもしれない。\n#Dreamina #DreaminaCPP @dreamina_ai",
+    "likes": 11
+  }
+}
