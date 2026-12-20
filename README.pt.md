@@ -2,11 +2,11 @@
 
 # Awesome Seedance 2.6 Prompts
 
-<p align="center"><a href="https://freebeat.ai/seedance-2-6-ai-video-generator?prompt_id=fal-sunbeam-ballet&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance26"><img src="previews/fal-sunbeam-ballet.jpg" width="240" alt="Ballet pirouettes through a sunbeam" title="Ballet pirouettes through a sunbeam"></a> <a href="https://freebeat.ai/seedance-2-6-ai-video-generator?prompt_id=openart-figure-skating&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance26"><img src="previews/openart-figure-skating.jpg" width="240" alt="Red-dress figure skating routine" title="Red-dress figure skating routine"></a> <a href="https://freebeat.ai/seedance-2-6-ai-video-generator?prompt_id=x-2133728306898116808&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance26"><img src="previews/x-2133728306898116808.jpg" width="240" alt="Dark fantasy colosseum duel" title="Dark fantasy colosseum duel"></a></p>
-<p align="center"><a href="https://freebeat.ai/seedance-2-6-ai-video-generator?prompt_id=byteplus-tilted-space-station&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance26"><img src="previews/byteplus-tilted-space-station.jpg" width="240" alt="Astronaut at a tilted space station" title="Astronaut at a tilted space station"></a> <a href="https://freebeat.ai/seedance-2-6-ai-video-generator?prompt_id=flixly-fox-snow&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance26"><img src="previews/flixly-fox-snow.jpg" width="240" alt="Illustrated fox trots over a snowy bridge" title="Illustrated fox trots over a snowy bridge"></a> <a href="https://freebeat.ai/seedance-2-6-ai-video-generator?prompt_id=byteplus-crosswind-runway&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance26"><img src="previews/byteplus-crosswind-runway.jpg" width="240" alt="Single-take fashion runway handoff" title="Single-take fashion runway handoff"></a></p>
-<p align="center"><a href="https://freebeat.ai/seedance-2-6-ai-video-generator?prompt_id=argil-chef-two-minutes&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance26"><img src="previews/argil-chef-two-minutes.jpg" width="240" alt="Chef calls for two minutes in a busy kitchen" title="Chef calls for two minutes in a busy kitchen"></a> <a href="https://freebeat.ai/seedance-2-6-ai-video-generator?prompt_id=flixly-coffee-counter&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance26"><img src="previews/flixly-coffee-counter.jpg" width="240" alt="Barista slides a cup across the counter" title="Barista slides a cup across the counter"></a> <a href="https://freebeat.ai/seedance-2-6-ai-video-generator?prompt_id=argil-cliff-village-drone&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance26"><img src="previews/argil-cliff-village-drone.jpg" width="240" alt="One-take flight up a seaside cliff" title="One-take flight up a seaside cliff"></a></p>
+<p align="center"><a href="https://freebeat.ai/seedance-2-6-ai-video-generator?prompt_id=fal-sunbeam-ballet&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance26"><img src="previews/fal-sunbeam-ballet.jpg" width="240" alt="Ballet pirouettes through a sunbeam" title="Ballet pirouettes through a sunbeam"></a> <a href="https://freebeat.ai/seedance-2-6-ai-video-generator?prompt_id=fb-dance&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance26"><img src="previews/fb-dance.jpg" width="240" alt="Hip-hop dancer hits every beat on a sunlit rooftop" title="Hip-hop dancer hits every beat on a sunlit rooftop"></a> <a href="https://freebeat.ai/seedance-2-6-ai-video-generator?prompt_id=fb-music-performance&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance26"><img src="previews/fb-music-performance.jpg" width="240" alt="Indie-soul singer performs on a twilight stage in 21:9" title="Indie-soul singer performs on a twilight stage in 21:9"></a></p>
+<p align="center"><a href="https://freebeat.ai/seedance-2-6-ai-video-generator?prompt_id=x-2133728306898116808&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance26"><img src="previews/x-2133728306898116808.jpg" width="240" alt="Dark fantasy colosseum duel" title="Dark fantasy colosseum duel"></a> <a href="https://freebeat.ai/seedance-2-6-ai-video-generator?prompt_id=byteplus-tilted-space-station&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance26"><img src="previews/byteplus-tilted-space-station.jpg" width="240" alt="Astronaut at a tilted space station" title="Astronaut at a tilted space station"></a> <a href="https://freebeat.ai/seedance-2-6-ai-video-generator?prompt_id=flixly-fox-snow&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance26"><img src="previews/flixly-fox-snow.jpg" width="240" alt="Illustrated fox trots over a snowy bridge" title="Illustrated fox trots over a snowy bridge"></a></p>
+<p align="center"><a href="https://freebeat.ai/seedance-2-6-ai-video-generator?prompt_id=byteplus-crosswind-runway&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance26"><img src="previews/byteplus-crosswind-runway.jpg" width="240" alt="Single-take fashion runway handoff" title="Single-take fashion runway handoff"></a> <a href="https://freebeat.ai/seedance-2-6-ai-video-generator?prompt_id=argil-chef-two-minutes&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance26"><img src="previews/argil-chef-two-minutes.jpg" width="240" alt="Chef calls for two minutes in a busy kitchen" title="Chef calls for two minutes in a busy kitchen"></a> <a href="https://freebeat.ai/seedance-2-6-ai-video-generator?prompt_id=flixly-coffee-counter&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance26"><img src="previews/flixly-coffee-counter.jpg" width="240" alt="Barista slides a cup across the counter" title="Barista slides a cup across the counter"></a></p>
 
-**30 prompts de 10 criadores, com atualização diária**
+**35 prompts de 11 criadores, com atualização diária**
 
 **[▶ Crie um vídeo agora →](https://freebeat.ai/seedance-2-6-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance26)**
 
@@ -26,12 +26,12 @@ Listas irmãs: [Awesome Seedance 2.0 / 2.5 Prompts](https://github.com/freebeatf
 
 ## Índice
 
-- [Videoclipes e performances](#music-videos) (2)
-- [Ação e aventura](#action) (7)
+- [Videoclipes e performances](#music-videos) (4)
+- [Ação e aventura](#action) (8)
 - [Curtas-metragens](#short-films) (2)
 - [Animação e fantasia](#animation) (2)
-- [Publicidade e moda](#ads-fashion) (3)
-- [Diálogo e comédia](#dialogue-comedy) (6)
+- [Publicidade e moda](#ads-fashion) (4)
+- [Diálogo e comédia](#dialogue-comedy) (7)
 - [Cotidiano](#everyday-life) (3)
 - [Movimentos de câmera e efeitos](#camera-effects) (5)
 - [Instale como skill](#install-as-a-skill)
@@ -52,6 +52,38 @@ fal · **[Experimente no Freebeat →](https://freebeat.ai/seedance-2-6-ai-video
 
 ```text
 She rises onto pointe, spins into three fast pirouettes and leaps across the floor in a grand jete, her skirt flaring and dust swirling through the sunbeams as she lands softly. The camera arcs around her, keeping her in focus. Sound of pointe shoes tapping the wooden floor and a quiet piano echoing in the hall.
+```
+
+</details>
+
+<a id="fb-dance"></a>
+### Hip-hop dancer hits every beat on a sunlit rooftop
+
+<a href="https://freebeat.ai/seedance-2-6-ai-video-generator?prompt_id=fb-dance&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance26"><img src="previews/fb-dance.jpg" width="260" alt="Hip-hop dancer hits every beat on a sunlit rooftop" title="Hip-hop dancer hits every beat on a sunlit rooftop"></a>
+
+Freebeat · **[Experimente no Freebeat →](https://freebeat.ai/seedance-2-6-ai-video-generator?prompt_id=fb-dance&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance26)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Full-body vertical shot of a female hip-hop dancer in a cobalt windbreaker, loose white parachute pants, and black low-top sneakers dancing on a sunlit cedar rooftop deck overlooking a distant glass skyline in late afternoon light. She hits every beat with crisp precision: tight chest pops, a rapid heel-toe glide across the planks, a snappy 360-degree turn with flying hair, and locks into a sharp low crouch on the final beat looking straight into the lens. Steady low-angle framing keeping her head and both sneakers fully inside the frame throughout. Sound: tight syncopated funk-hop beat with punchy kicks and crisp rimshots, sneakers tapping and sliding on wood planks, subtle rooftop breeze.
+```
+
+</details>
+
+<a id="fb-music-performance"></a>
+### Indie-soul singer performs on a twilight stage in 21:9
+
+<a href="https://freebeat.ai/seedance-2-6-ai-video-generator?prompt_id=fb-music-performance&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance26"><img src="previews/fb-music-performance.jpg" width="260" alt="Indie-soul singer performs on a twilight stage in 21:9" title="Indie-soul singer performs on a twilight stage in 21:9"></a>
+
+Freebeat · **[Experimente no Freebeat →](https://freebeat.ai/seedance-2-6-ai-video-generator?prompt_id=fb-music-performance&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance26)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Anamorphic widescreen 21:9 shot on an intimate outdoor twilight amphitheater stage lit by warm Edison string bulbs and deep indigo dusk sky behind stone arches. A poised female indie-soul singer in a rust-colored satin jacket leans into a brushed-steel stage microphone and sings one soaring line with clear lip movement, "Keep the headlights on till the morning breaks," letting the last syllable ring out with a subtle smile while a softly blurred guitarist strums behind her. Slow curving Steadicam arc from side profile into a rich cinematic close-up of her face and microphone. Sound: expressive warm female vocal synced to her lips, sparkling clean electric guitar chords, soft kick and rimshot, and gentle open-air crowd ambience.
 ```
 
 </details>
@@ -230,6 +262,22 @@ fal · **[Experimente no Freebeat →](https://freebeat.ai/seedance-2-6-ai-video
 
 ```text
 A mountain biker races down a narrow ridge trail at golden hour, the camera chasing close behind the rear wheel. Cut to a low angle as the rider launches off a rock drop, dust and gravel spraying into the sunlight, then lands hard, skids around a tight bend and keeps going. Sound of tires crunching gravel, wind rushing, heavy breathing.
+```
+
+</details>
+
+<a id="fb-action"></a>
+### FPV chase of a rally car through a desert canyon
+
+<a href="https://freebeat.ai/seedance-2-6-ai-video-generator?prompt_id=fb-action&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance26"><img src="previews/fb-action.jpg" width="260" alt="FPV chase of a rally car through a desert canyon" title="FPV chase of a rally car through a desert canyon"></a>
+
+Freebeat · **[Experimente no Freebeat →](https://freebeat.ai/seedance-2-6-ai-video-generator?prompt_id=fb-action&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance26)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Dynamic low-slung FPV chase shot sweeping behind a matte-silver rally car tearing down a red-rock desert canyon track at sunset. The car whips hard into a tight gravel hairpin, rear tires breaking traction and throwing a towering plume of terracotta dust illuminated by blinding golden backlight; the camera banks low past the spinning front wheel and surges out ahead of the bumper as the car accelerates straight down the straightaway. Sound: roaring turbocharged flat-four engine, aggressive wastegate flutter, gravel spraying violently against metal underbody, and rushing wind.
 ```
 
 </details>
@@ -449,6 +497,22 @@ Give the hangers and the finger tapping on glass the same rhythm. Accelerate the
 
 </details>
 
+<a id="fb-product-ad"></a>
+### Amber perfume bottle surrounded by gold mist and ripples
+
+<a href="https://freebeat.ai/seedance-2-6-ai-video-generator?prompt_id=fb-product-ad&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance26"><img src="previews/fb-product-ad.jpg" width="260" alt="Amber perfume bottle surrounded by gold mist and ripples" title="Amber perfume bottle surrounded by gold mist and ripples"></a>
+
+Freebeat · **[Experimente no Freebeat →](https://freebeat.ai/seedance-2-6-ai-video-generator?prompt_id=fb-product-ad&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance26)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Luxury commercial macro shot of an angular smoked-amber glass perfume bottle resting on dark honed travertine stone inside a shallow pool of still water. A single fine gold mist plume bursts outward behind the bottle as warm side-light cuts through the liquid and concentric ripples expand sharply across the water surface around the base. Controlled slow dolly-in rotating slightly around the centered hero silhouette to a razor-sharp stop. Sound: crisp glass cap click, soft pressurized perfume atomizer hiss, delicate water ripple shimmer, and a warm deep bass bloom on the final frame.
+```
+
+</details>
+
 <a id="segmind-chili-crisp"></a>
 ### Chili crisp product spot from two images
 
@@ -533,6 +597,22 @@ A little later Mom turns the developed print face up and lays it flat on the woo
 Hard cut to the youngest girl’s face. She pushes the bunny ears aside and whips around. “Grandpa?” Follow her gaze to the back right. The same white-haired Grandpa peeks out from behind the Christmas tree, smiling, first his face and shoulders, then his hand forming the same V beside his face. She flies into his arms. Her brother and sister join the hug. With her arms around Grandpa’s neck, she turns to Mom and shouts, “One more!” Mom laughs and grabs the camera from the coffee table. The second shutter click lands at the peak of the family’s laughter.
 
 Light pizzicato strings and the crackle of the fire. During the close-up of the photo, hear only the youngest girl’s delighted gasp. Natural English dialogue, no narration or subtitles.
+```
+
+</details>
+
+<a id="fb-dialogue"></a>
+### Two coworkers trade jokes in a diner kitchen
+
+<a href="https://freebeat.ai/seedance-2-6-ai-video-generator?prompt_id=fb-dialogue&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance26"><img src="previews/fb-dialogue.jpg" width="260" alt="Two coworkers trade jokes in a diner kitchen" title="Two coworkers trade jokes in a diner kitchen"></a>
+
+Freebeat · **[Experimente no Freebeat →](https://freebeat.ai/seedance-2-6-ai-video-generator?prompt_id=fb-dialogue&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance26)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Inside a warm stainless-steel diner kitchen late after closing, two coworkers wipe down the pass counter under humming fluorescent fixtures. A tired head chef in a charcoal apron stacks two ceramic plates, looks up, and asks wryly, "You sure the morning crew remembers how to light the flat-top?" A younger line cook in a white tee grins while hanging a towel over her shoulder and replies, "Relax, chef—I taped your diagram right above the switch." Smooth medium two-shot drifting slowly laterally across the chrome pass with shallow depth of field. Sound: two clear distinct voices synced to their lips, gentle clink of ceramic plates, faint refrigerator hum, and a soft towel snap.
 ```
 
 </details>

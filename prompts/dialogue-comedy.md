@@ -71,6 +71,22 @@ Light pizzicato strings and the crackle of the fire. During the close-up of the 
 
 </details>
 
+<a id="fb-dialogue"></a>
+### Two coworkers trade jokes in a diner kitchen
+
+<a href="https://freebeat.ai/seedance-2-6-ai-video-generator?prompt_id=fb-dialogue&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance26"><img src="../previews/fb-dialogue.jpg" width="260" alt="Two coworkers trade jokes in a diner kitchen" title="Two coworkers trade jokes in a diner kitchen"></a>
+
+Freebeat · **[Try it on Freebeat →](https://freebeat.ai/seedance-2-6-ai-video-generator?prompt_id=fb-dialogue&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance26)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Inside a warm stainless-steel diner kitchen late after closing, two coworkers wipe down the pass counter under humming fluorescent fixtures. A tired head chef in a charcoal apron stacks two ceramic plates, looks up, and asks wryly, "You sure the morning crew remembers how to light the flat-top?" A younger line cook in a white tee grins while hanging a towel over her shoulder and replies, "Relax, chef—I taped your diagram right above the switch." Smooth medium two-shot drifting slowly laterally across the chrome pass with shallow depth of field. Sound: two clear distinct voices synced to their lips, gentle clink of ceramic plates, faint refrigerator hum, and a soft towel snap.
+```
+
+</details>
+
 <a id="flixly-fisherman-pier"></a>
 ### Fisherman calls out from a pier
 

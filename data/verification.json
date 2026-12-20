@@ -527,5 +527,100 @@
     "language": "ja",
     "prompt": "日本の実写の超高速フィジカルコメディ。縦9:16・15秒・7カット。社長は終始真顔。\n画像1＝顔、画像2＝体と服、音声1＝最後の台詞の声。\n①机の上を腹ばいで滑る ②右手で黄色いカップ ③左肘で紫のファイル ④右膝でオレンジの椅子を止める ⑤腕時計の左手でピンクのベル ⑥落ちる緑のマーカーを右つま先で蹴り上げる ⑦左手でつかむ ⑧左胸ポケットに差す ⑨ずっと右手のカップを置く ⑩座って「あ、みんな、すわって。」\nカップは②〜⑨まで右手から離さない。左右反転・背面なし。\n──────────────\n制作フロー\nClaude Codeが司令塔 /  Dreamina CLIで2.5と2.6を同時に生成  → ffmpegで左右比較に組み立て\n──────────────\n2.5も7個は拾っていて、十分強い。\nただ持ったまま別のことをするみたいな、指示が重なるところで2.6の差がはっきり出たかもしれない。\n#Dreamina #DreaminaCPP @dreamina_ai",
     "likes": 11
+  },
+  "fb-dialogue": {
+    "status": "found",
+    "model": "Seedance 2.6",
+    "model_id": 274,
+    "source": "Freebeat staging",
+    "source_date": "2026-12-20",
+    "evidence": "Benchmark RESULT.md pairs the final prompt with the completed generation task.",
+    "serialNo": "D001584113124037234688GRNF",
+    "resolution": "720p",
+    "prompt_hash": "sha256:3bb121b40ab0791462129d9aae3d89b45938b049fd2b56b91d6fa0b29581ffd6",
+    "video_url": "https://freebeat.ai/images/model-launch/seedance-2-6/examples/dialogue.mp4",
+    "preview": {
+      "kind": "output video frame",
+      "source": "previews/fb-dialogue.jpg",
+      "bytes": 36062
+    },
+    "duration": 8,
+    "aspect_ratio": "16:9"
+  },
+  "fb-dance": {
+    "status": "found",
+    "model": "Seedance 2.6",
+    "model_id": 274,
+    "source": "Freebeat staging",
+    "source_date": "2026-12-20",
+    "evidence": "Benchmark RESULT.md pairs the final prompt with the completed generation task.",
+    "serialNo": "D0015841131241211207685MUL",
+    "resolution": "720p",
+    "prompt_hash": "sha256:1e568869c0f36cee6f772902304f64937edcc79aafbe05deca93bcfe149a01b5",
+    "video_url": "https://freebeat.ai/images/model-launch/seedance-2-6/examples/dance.mp4",
+    "preview": {
+      "kind": "output video frame",
+      "source": "previews/fb-dance.jpg",
+      "bytes": 76134
+    },
+    "duration": 8,
+    "aspect_ratio": "9:16"
+  },
+  "fb-product-ad": {
+    "status": "found",
+    "model": "Seedance 2.6",
+    "model_id": 274,
+    "source": "Freebeat staging",
+    "source_date": "2026-12-20",
+    "evidence": "Benchmark RESULT.md pairs the final prompt with the completed generation task.",
+    "serialNo": "D001584113124553134080JBU8",
+    "resolution": "720p",
+    "prompt_hash": "sha256:8a6731cc39b8ec39ce2b78a3637dd00cf899cd7a7c294df4b71c79e7878ee7a9",
+    "video_url": "https://freebeat.ai/images/model-launch/seedance-2-6/examples/product-ad.mp4",
+    "preview": {
+      "kind": "output video frame",
+      "source": "previews/fb-product-ad.jpg",
+      "bytes": 41602
+    },
+    "duration": 6,
+    "aspect_ratio": "1:1"
+  },
+  "fb-action": {
+    "status": "found",
+    "model": "Seedance 2.6",
+    "model_id": 274,
+    "source": "Freebeat staging",
+    "source_date": "2026-12-20",
+    "evidence": "Benchmark RESULT.md pairs the final prompt with the completed generation task.",
+    "serialNo": "D0015841131240707891205VEJ",
+    "resolution": "720p",
+    "prompt_hash": "sha256:b4ec0c03bac2061ae45df633368be973025d4e3d64fbb5db59fdde6e591b505f",
+    "video_url": "https://freebeat.ai/images/model-launch/seedance-2-6/examples/action.mp4",
+    "preview": {
+      "kind": "output video frame",
+      "source": "previews/fb-action.jpg",
+      "bytes": 24996
+    },
+    "duration": 8,
+    "aspect_ratio": "16:9"
+  },
+  "fb-music-performance": {
+    "status": "found",
+    "model": "Seedance 2.6",
+    "model_id": 274,
+    "source": "Freebeat staging",
+    "source_date": "2026-12-20",
+    "evidence": "Benchmark RESULT.md pairs the final prompt with the completed generation task.",
+    "serialNo": "D0015841131242888929283SG0",
+    "resolution": "720p",
+    "prompt_hash": "sha256:17f62a20230557b459e923f79272fd9fb789132cfb2ecced5ad7bd604cefff60",
+    "video_url": "https://freebeat.ai/images/model-launch/seedance-2-6/examples/music-performance.mp4",
+    "preview": {
+      "kind": "output video frame",
+      "source": "previews/fb-music-performance.jpg",
+      "bytes": 17752
+    },
+    "duration": 10,
+    "aspect_ratio": "21:9"
   }
 }

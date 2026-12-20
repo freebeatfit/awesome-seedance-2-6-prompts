@@ -54,6 +54,22 @@ Give the hangers and the finger tapping on glass the same rhythm. Accelerate the
 
 </details>
 
+<a id="fb-product-ad"></a>
+### Amber perfume bottle surrounded by gold mist and ripples
+
+<a href="https://freebeat.ai/seedance-2-6-ai-video-generator?prompt_id=fb-product-ad&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance26"><img src="../previews/fb-product-ad.jpg" width="260" alt="Amber perfume bottle surrounded by gold mist and ripples" title="Amber perfume bottle surrounded by gold mist and ripples"></a>
+
+Freebeat · **[Try it on Freebeat →](https://freebeat.ai/seedance-2-6-ai-video-generator?prompt_id=fb-product-ad&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance26)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Luxury commercial macro shot of an angular smoked-amber glass perfume bottle resting on dark honed travertine stone inside a shallow pool of still water. A single fine gold mist plume bursts outward behind the bottle as warm side-light cuts through the liquid and concentric ripples expand sharply across the water surface around the base. Controlled slow dolly-in rotating slightly around the centered hero silhouette to a razor-sharp stop. Sound: crisp glass cap click, soft pressurized perfume atomizer hiss, delicate water ripple shimmer, and a warm deep bass bloom on the final frame.
+```
+
+</details>
+
 <a id="segmind-chili-crisp"></a>
 ### Chili crisp product spot from two images
 

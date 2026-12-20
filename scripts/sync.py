@@ -92,11 +92,11 @@ RATIOS = {(21, 9): "21:9", (16, 9): "16:9", (4, 3): "4:3", (1, 1): "1:1", (3, 4)
 
 # Freebeat's own showcase films ingested from benchmark RESULT.md when present.
 FREEBEAT_FILMS = {
-    "dialogue": ("fb-dialogue", "Two travelers talk in a sunlit coastal train compartment", "dialogue-comedy"),
-    "dance": ("fb-dance", "Street dancer locks onto every beat on a golden-hour court", "music-videos"),
-    "product-ad": ("fb-product-ad", "Macro espresso pull into a double-walled glass cup", "ads-fashion"),
-    "anime": ("fb-anime", "Hand-drawn anime girl coasts downhill overlooking a harbor", "animation"),
-    "music-performance": ("fb-music-performance", "Studio vocalist sings one heartfelt line in 21:9", "music-videos"),
+    "dialogue": ("Two coworkers trade jokes in a diner kitchen", "dialogue-comedy"),
+    "dance": ("Hip-hop dancer hits every beat on a sunlit rooftop", "music-videos"),
+    "product-ad": ("Amber perfume bottle surrounded by gold mist and ripples", "ads-fashion"),
+    "action": ("FPV chase of a rally car through a desert canyon", "action"),
+    "music-performance": ("Indie-soul singer performs on a twilight stage in 21:9", "music-videos"),
 }
 
 
@@ -228,7 +228,9 @@ def prompt_hash(prompt):
 
 
 def exclusion_keys(entry):
-    yield entry["id"]
+    # Freebeat showcase IDs are reused by different model galleries.
+    if not entry["id"].startswith("fb-"):
+        yield entry["id"]
     if entry.get("prompt"):
         yield prompt_hash(entry["prompt"])
 
@@ -467,22 +469,28 @@ def parse_freebeat_result_table(result_md_text):
     for line in result_md_text.splitlines():
         if not line.startswith("| `"):
             continue
-        cells = [cell.strip() for cell in line.strip().strip("|").split("|")]
+        cells = [cell.strip() for cell in line.strip().strip("|").split("|", 8)]
         if len(cells) < 9:
             continue
         film_key = cells[0].strip("`")
         if film_key not in FREEBEAT_FILMS:
             continue
-        dur_match = re.search(r"(\d+(?:\.\d+)?)\s*s", cells[1])
-        duration = float(dur_match.group(1)) if dur_match else 8.0
-        ratio = cells[2].strip("`")
-        prompt = cells[8].strip()
-        if full_prompt(prompt):
-            rows[film_key] = {"duration": duration, "aspect_ratio": ratio, "prompt": prompt}
+        duration = re.search(r"(\d+(?:\.\d+)?)\s*s", cells[1])
+        resolution = re.search(r"\b\d+p\b", cells[3])
+        serial = re.search(r"/\s*`([^`]+)`", cells[5])
+        prompt = full_prompt(cells[8])
+        if duration and resolution and serial and prompt:
+            rows[film_key] = {
+                "duration": float(duration.group(1)),
+                "aspect_ratio": cells[2].strip("`"),
+                "prompt": prompt,
+                "resolution": resolution.group(),
+                "serialNo": serial.group(1),
+            }
     return rows
 
 
-def ingest_freebeat_films(entries, root=ROOT, films_dir=DEFAULT_FREEBEAT_FILMS_DIR, added=None):
+def ingest_freebeat_films(entries, verification, root=ROOT, films_dir=DEFAULT_FREEBEAT_FILMS_DIR, added=None):
     films_path = Path(films_dir)
     result_md = films_path / "RESULT.md"
     web_dir = films_path / "web"
@@ -502,11 +510,12 @@ def ingest_freebeat_films(entries, root=ROOT, films_dir=DEFAULT_FREEBEAT_FILMS_D
     by_id = {entry["id"]: index for index, entry in enumerate(entries)}
     updated = list(entries)
     ingested = 0
-    for film_key, (fb_id, title, category) in FREEBEAT_FILMS.items():
+    for film_key, (title, category) in FREEBEAT_FILMS.items():
         row = parsed.get(film_key)
         poster = web_dir / f"{film_key}.jpg"
         if not row or not poster.exists():
             continue
+        fb_id = f"fb-{film_key}"
         preview_bytes = compact_jpeg_bytes(poster)
         write_if_changed(root / "previews" / f"{fb_id}.jpg", preview_bytes)
         entry = {
@@ -518,7 +527,7 @@ def ingest_freebeat_films(entries, root=ROOT, films_dir=DEFAULT_FREEBEAT_FILMS_D
             "aspect_ratio": row["aspect_ratio"],
             "language": "en",
             "prompt": row["prompt"],
-            "creator": "freebeat",
+            "creator": "Freebeat",
             "post_url": PAGE_URL,
             "thumbnail": f"previews/{fb_id}.jpg",
             "video_url": f"{FREEBEAT_VIDEO_BASE}/{film_key}.mp4",
@@ -532,6 +541,25 @@ def ingest_freebeat_films(entries, root=ROOT, films_dir=DEFAULT_FREEBEAT_FILMS_D
             updated.append(entry)
             by_id[fb_id] = len(updated) - 1
             ingested += 1
+        verification[fb_id] = {
+            "status": "found",
+            "model": "Seedance 2.6",
+            "model_id": 274,
+            "source": "Freebeat staging",
+            "source_date": entry["date_added"],
+            "evidence": "Benchmark RESULT.md pairs the final prompt with the completed generation task.",
+            "serialNo": row["serialNo"],
+            "resolution": row["resolution"],
+            "prompt_hash": prompt_hash(entry["prompt"]),
+            "video_url": entry["video_url"],
+            "preview": {
+                "kind": "output video frame",
+                "source": entry["thumbnail"],
+                "bytes": len(preview_bytes),
+            },
+            "duration": entry["duration"],
+            "aspect_ratio": entry["aspect_ratio"],
+        }
     return updated, ingested
 
 
@@ -628,7 +656,7 @@ def sync(root=ROOT, sources=None, model_terms=DEFAULT_MODEL_TERMS, films_dir=DEF
         return 1
 
     entries = existing + new_entries
-    entries, fb_ingested = ingest_freebeat_films(entries, root=root, films_dir=films_dir, added=added)
+    entries, fb_ingested = ingest_freebeat_films(entries, verification, root=root, films_dir=films_dir, added=added)
     for entry in entries:
         if not excluded_ids.isdisjoint(exclusion_keys(entry)):
             raise ValueError(f"Sister repo prompt reused: {entry['id']}")

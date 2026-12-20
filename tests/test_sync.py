@@ -235,8 +235,9 @@ class SyncTests(unittest.TestCase):
         self.assertEqual(sync.prompt_mode([], ref_prompt), "reference")
         self.assertEqual(sync.prompt_mode([], PROMPT), "t2v")
 
-    def test_freebeat_film_ingestion_runs_when_present_and_skips_when_absent(self):
-        entries, count = sync.ingest_freebeat_films([], root=self.root, films_dir=self.root / "missing")
+    @patch.object(sync, "read_json")
+    def test_freebeat_film_ingestion_runs_when_present_and_skips_when_absent(self, read):
+        entries, count = sync.ingest_freebeat_films([], {}, root=self.root, films_dir=self.root / "missing")
         self.assertEqual((entries, count), ([], 0))
 
         films_dir = self.root / "films"
@@ -245,16 +246,27 @@ class SyncTests(unittest.TestCase):
         (films_dir / "RESULT.md").write_text(
             "| ID | Duration | Ratio | Resolution | Credits | Task | Verdict | Wall | Final Prompt |\n"
             "|---|---|---|---|---|---|---|---|---|\n"
-            f"| `dialogue` | 8 s (`8.064 s`) | 16:9 | `720p` | `504` | `1` | keep | `130 s` | {PROMPT} |\n",
+            f"| `dialogue` | 8 s / `8.064 s` | 16:9 | `1280×720` (`720p`) | `504` | id `1` / `D123` | keep | `130 s` | {PROMPT} |\n",
             encoding="utf-8",
         )
-        entries, count = sync.ingest_freebeat_films([], root=self.root, films_dir=films_dir, added="2026-12-10")
-        self.assertEqual(count, 1)
+        excluded = self.root / "data/excluded-ids.json"
+        excluded.parent.mkdir()
+        excluded.write_text('["fb-dialogue"]\n')
+        read.side_effect = [[], [{"id": "fb-dialogue", "prompt": "A different film from the sister gallery."}]]
+        self.assertEqual(self.run_sync("working-url", films_dir=films_dir, sister_url="sister-url"), 0)
+        self.assertIn("Freebeat films ingested: 1", self.output.getvalue())
+        entries = self.entries()
         self.assertEqual(entries[0]["id"], "fb-dialogue")
+        self.assertEqual(entries[0]["creator"], "Freebeat")
         self.assertEqual(entries[0]["category"], "dialogue-comedy")
         self.assertEqual(entries[0]["duration"], 8)
         self.assertEqual(entries[0]["aspect_ratio"], "16:9")
-        self.assertTrue((self.root / "previews/fb-dialogue.jpg").exists())
+        self.assertEqual((self.root / "previews/fb-dialogue.jpg").read_bytes(), JPEG_BYTES)
+        self.assertEqual((self.root / "data/prompts/fb-dialogue.txt").read_text(), PROMPT)
+        verification = json.loads((self.root / "data/verification.json").read_bytes())["fb-dialogue"]
+        self.assertEqual(verification["model_id"], 274)
+        self.assertEqual(verification["serialNo"], "D123")
+        self.assertEqual(verification["resolution"], "720p")
         pages = build_readme.render_all(entries)
         self.assertIn("?prompt_id=fb-dialogue&", pages[Path("README.md")])
 

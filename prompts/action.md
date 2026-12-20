@@ -156,6 +156,22 @@ A mountain biker races down a narrow ridge trail at golden hour, the camera chas
 
 </details>
 
+<a id="fb-action"></a>
+### FPV chase of a rally car through a desert canyon
+
+<a href="https://freebeat.ai/seedance-2-6-ai-video-generator?prompt_id=fb-action&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance26"><img src="../previews/fb-action.jpg" width="260" alt="FPV chase of a rally car through a desert canyon" title="FPV chase of a rally car through a desert canyon"></a>
+
+Freebeat · **[Try it on Freebeat →](https://freebeat.ai/seedance-2-6-ai-video-generator?prompt_id=fb-action&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance26)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Dynamic low-slung FPV chase shot sweeping behind a matte-silver rally car tearing down a red-rock desert canyon track at sunset. The car whips hard into a tight gravel hairpin, rear tires breaking traction and throwing a towering plume of terracotta dust illuminated by blinding golden backlight; the camera banks low past the spinning front wheel and surges out ahead of the bumper as the car accelerates straight down the straightaway. Sound: roaring turbocharged flat-four engine, aggressive wastegate flutter, gravel spraying violently against metal underbody, and rushing wind.
+```
+
+</details>
+
 <a id="oakgen-rooftop-parkour"></a>
 ### Rooftop parkour in a yellow windbreaker
 
